@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# But include these specific files
+!main.py
+!uii.py
+!app.ico
+!README.md
+!requirements.txt
+
+# Don't ignore .gitignore itself
+!.gitignore

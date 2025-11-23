@@ -1,0 +1,5 @@
+ollama
+keyboard
+pyperclip
+winotify
+pyinstaller
