@@ -25,7 +25,7 @@ A lightweight, system-native AI tool for Windows that summarizes any text you hi
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/sreyaas/magic-summarizer.git
+   git clone https://github.com/sreyaaas/magic-summarizer.git
    cd magic-summarizer
    ```
 
